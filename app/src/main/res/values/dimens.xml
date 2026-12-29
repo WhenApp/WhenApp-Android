@@ -5,6 +5,8 @@
     <dimen name="ic_clear_margin">16dp</dimen>
     <dimen name="dots_height">30dp</dimen>
     <dimen name="dots_margin_bottom">20dp</dimen>
+    <dimen name="welcome_dot_size">8dp</dimen>
+    <dimen name="welcome_dot_margin">4dp</dimen>
     <dimen name="img_width_height">120dp</dimen>
     <dimen name="slide_title">30dp</dimen>
     <dimen name="slide_desc">16dp</dimen>
